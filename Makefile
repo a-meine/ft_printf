@@ -6,7 +6,7 @@
 #    By: ameine <ameine@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/11/01 23:14:15 by ameine            #+#    #+#              #
-#    Updated: 2025/11/11 17:18:31 by ameine           ###   ########.fr        #
+#    Updated: 2025/11/11 17:29:06 by ameine           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -47,8 +47,6 @@ $(NAME): $(OBJECT)
 
 clean:
 	rm -f $(OBJECT) a.out
-	find . -type f \( ! \( -name '*.c' -o -name '*.h' -o -name 'Makefile' \) -o -name 'main.c' \)
-
 
 fclean: clean
 	rm -f $(NAME)
